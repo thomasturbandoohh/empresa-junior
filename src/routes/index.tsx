@@ -484,7 +484,7 @@ function Index() {
           <span className="eyebrow eyebrow-dark"><span className="eyebrow-dot" /> O teu próximo capítulo começa aqui</span>
           <h2>Está na hora de dar<br />à tua marca <span>uma vitrine.</span></h2>
           <p>Prepara o teu negócio para ser descoberto. O espaço é teu — a história também.</p>
-          <a className="button button-dark" href="#inicio">Quero fazer parte <ArrowUpRight size={18} /></a>
+          <a className="button button-dark" href="#planos">Quero fazer parte <ArrowUpRight size={18} /></a>
         </div>
         <div className="final-cta-art" aria-hidden="true">
           <div className="cta-shape cta-shape-one" />
