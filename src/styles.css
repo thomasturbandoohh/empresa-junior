@@ -2320,3 +2320,46 @@ button {
   .admin-window { min-height: 135px; }
   .admin-table { gap: 10px; }
 }
+
+
+/* Final layout refinements */
+.feature-card-dark {
+  grid-column: 1 / -1;
+  min-height: 230px;
+}
+
+.feature-card-dark h3,
+.feature-card-dark p {
+  max-width: 480px;
+}
+
+.subscription-orbit {
+  right: 12%;
+  bottom: -42px;
+  width: 180px;
+  height: 180px;
+}
+
+.subscription-orbit::before { inset: 18px; }
+.subscription-orbit::after { inset: 38px; }
+.subscription-orbit strong { top: 66px; left: 66px; }
+
+@media (max-width: 760px) {
+  .feature-card-large {
+    grid-row: auto;
+  }
+
+  .feature-card-dark {
+    grid-column: auto;
+  }
+
+  .subscription-orbit {
+    right: 25px;
+    width: 145px;
+    height: 145px;
+  }
+
+  .subscription-orbit::before { inset: 15px; }
+  .subscription-orbit::after { inset: 31px; }
+  .subscription-orbit strong { top: 49px; left: 49px; }
+}
